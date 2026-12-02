@@ -1,0 +1,7 @@
+interface:
+  display_name: "Codex Pets 繁中懶人包"
+  short_description: "用繁中一步步做自己的 Codex Pets 電子寵物"
+  default_prompt: "Use $codex-pets-zh-tw to guide me in Traditional Chinese through creating a custom Codex Pet from my images."
+
+policy:
+  allow_implicit_invocation: true
